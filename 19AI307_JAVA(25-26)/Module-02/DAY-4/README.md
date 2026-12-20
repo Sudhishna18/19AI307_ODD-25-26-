@@ -31,11 +31,13 @@ To write a Java program that initializes object variables using a constructor an
 
 
 ## PROGRAM:
+```
 /*
-Program to implement a Variable scope and Constructor using Java
-## Developed by: SUDHISHNA P
+Program to implement a Access Specifiers using Java
+## Developed by:  SUDHISHNA P
 ## RegisterNumber: 212224040336
 */
+```
 
 ## SOURCE CODE:
 
